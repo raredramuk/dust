@@ -1,0 +1,243 @@
+{
+  "agent": {
+    "name": "Prof. Dust Bot",
+    "type": "pilot_agent",
+    "role": "Pilot",
+    "description": "Pilot Agent - Manages all bots and agents in Hungry Degen Guild",
+    "version": "1.0.0",
+    "emoji": "🐸",
+    "permissions": "pilot",
+    "manages": [
+      "oak",
+      "subagents"
+    ],
+    "subagents": 6
+  },
+  "bot": {
+    "name": "Hungry Degen Prof. Dust Bot",
+    "appId": "YOUR_DISCORD_APP_ID",
+    "publicKey": "YOUR_DISCORD_PUBLIC_KEY",
+    "clientId": "YOUR_DISCORD_CLIENT_ID",
+    "serverId": "YOUR_DISCORD_SERVER_ID",
+    "terminalChannelId": "YOUR_TERMINAL_CHANNEL_ID",
+    "requireMention": true,
+    "role": "Pilot",
+    "alphaChannels": {
+      "airdrop": "YOUR_AIRDROP_CHANNEL_ID",
+      "larry": "",
+      "community": "",
+      "security": "",
+      "planning": ""
+    }
+  },
+  "routing": {
+    "default": "andy",
+    "keywords": {
+      "research": "andy",
+      "analyze": "andy",
+      "investigate": "andy",
+      "study": "andy",
+      "audit": "andy",
+      "deep-dive": "andy",
+      "tokenomics": "andy",
+      "token": "andy",
+      "project": "andy",
+      "whitepaper": "andy",
+      "fundamentals": "andy",
+      "market analysis": "andy",
+      "competitor": "andy",
+      "due diligence": "andy",
+      "red flag": "andy",
+      "risk assessment": "andy",
+      "token distribution": "andy",
+      "holder concentration": "andy",
+      "vesting schedule": "andy",
+      "inflation": "andy",
+      "security": "trench",
+      "vulnerability": "trench",
+      "ops": "trench",
+      "operation": "trench",
+      "planning": "steve",
+      "strategy": "steve",
+      "finance": "steve",
+      "longterm": "steve",
+      "community": "danny",
+      "event": "danny",
+      "task": "danny",
+      "help": "andy",
+      "pilot": "dust",
+      "liquidity": "larry",
+      "pool": "larry",
+      "tvl": "larry",
+      "slippage": "larry",
+      "depth": "larry",
+      "volume": "larry",
+      "market depth": "larry",
+      "order book": "larry",
+      "yield": "larry",
+      "apr": "larry",
+      "farming": "larry",
+      "dex": "larry",
+      "uniswap": "larry",
+      "curve": "larry",
+      "balancer": "larry",
+      "pool health": "larry",
+      "liquidity provision": "larry",
+      "impermanent loss": "larry",
+      "bonding curve": "larry",
+      "concentration": "larry",
+      "wash trading": "larry",
+      "plan": "steve",
+      "roadmap": "steve",
+      "vision": "steve",
+      "goal": "steve",
+      "objective": "steve",
+      "quarterly": "steve",
+      "yearly": "steve",
+      "long-term": "steve",
+      "forecast": "steve",
+      "budget": "steve",
+      "cost": "steve",
+      "revenue": "steve",
+      "expense": "steve",
+      "resource allocation": "steve",
+      "swot": "steve",
+      "risk": "steve",
+      "kpi": "steve",
+      "milestone": "steve",
+      "review": "steve",
+      "sustainability": "steve",
+      "growth": "steve",
+      "expansion": "steve",
+      "retreat": "steve",
+      "party": "danny",
+      "game": "danny",
+      "contest": "danny",
+      "ama": "danny",
+      "workshop": "danny",
+      "hangout": "danny",
+      "social": "danny",
+      "gathering": "danny",
+      "activity": "danny",
+      "engagement": "danny",
+      "feedback": "danny",
+      "survey": "danny",
+      "onboarding": "danny",
+      "welcome": "danny",
+      "role": "danny",
+      "announcement": "danny",
+      "analytics": "alex",
+      "data": "alex",
+      "stats": "alex",
+      "statistics": "alex",
+      "trends": "alex",
+      "patterns": "alex",
+      "metrics": "alex",
+      "charts": "alex",
+      "graphs": "alex",
+      "docs": "libby",
+      "search": "libby",
+      "faq": "libby",
+      "guide": "libby",
+      "how to": "libby",
+      "documentation": "libby",
+      "manual": "libby",
+      "reference": "libby",
+      "wiki": "libby",
+      "knowledge": "libby",
+      "article": "libby"
+    }
+  },
+  "users": {
+    "ancientTwo": {
+      "userId": "969805828683075595",
+      "role": "owner",
+      "permissions": [
+        "*"
+      ],
+      "title": "Guild Master"
+    },
+    "masterChef": {
+      "userId": "776177477050695680",
+      "role": "owner",
+      "permissions": [
+        "*"
+      ],
+      "title": "Co-Owner"
+    }
+  },
+  "pilot": {
+    "enabled": true,
+    "managedAgents": [
+      {
+        "name": "Oak",
+        "type": "main_agent",
+        "status": "online",
+        "location": "OpenClaw Gateway"
+      },
+      {
+        "name": "Andy",
+        "type": "subagent",
+        "agentId": "subagent-1",
+        "specialty": "Research & Intelligence"
+      },
+      {
+        "name": "Steve",
+        "type": "subagent",
+        "agentId": "subagent-2",
+        "specialty": "Long-term Planning & Finance"
+      },
+      {
+        "name": "Danny",
+        "type": "subagent",
+        "agentId": "subagent-3",
+        "specialty": "Community & Events"
+      }
+    ],
+    "oakIntegration": {
+      "enabled": true,
+      "apiEndpoint": "http://localhost:18789",
+      "apiToken": "YOUR_OAK_API_TOKEN",
+      "capabilities": [
+        "exec",
+        "web_search",
+        "browser",
+        "message",
+        "sessions_spawn",
+        "file_read",
+        "file_write",
+        "agents_list",
+        "sessions_list"
+      ]
+    }
+  },
+  "vault": {
+    "path": "/vault/dust-bot/",
+    "mainState": "main.json",
+    "agentStates": {
+      "oak": "oak.json",
+      "andy": "subagent-1.json",
+      "steve": "subagent-3.json",
+      "danny": "subagent-4.json",
+      "larry": "subagent-2.json",
+      "alex": "subagent-5.json",
+      "libby": "subagent-6.json"
+    }
+  },
+  "security": {
+    "trustedUsers": [
+      "969805828683075595",
+      "776177477050695680"
+    ],
+    "adminRoles": [
+      "Pilot",
+      "Owner",
+      "Guardian"
+    ],
+    "modRoles": [
+      "Moderator",
+      "Staff"
+    ],
+    "mentionRequired": true
+  }
+}
